@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kitchen Must Haves ⭐</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#f7f7f7;
+    color:#333;
+}
+
+/* HERO SECTION */
+.hero{
+    height:90vh;
+    background:url('https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1600&q=80') center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    position:relative;
+}
+
+.hero::after{
+    content:'';
+    position:absolute;
+    top:0;left:0;
+    width:100%;height:100%;
+    background:rgba(0,0,0,0.55);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero h1{
+    font-size:55px;
+    margin:0;
+}
+
+.hero p{
+    font-size:18px;
+    margin-top:10px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#e60023;
+    color:white;
+    border-radius:30px;
+    text-decoration:none;
+    transition:0.3s;
+    font-weight:500;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+    background:#c4001c;
+}
+
+/* SECTION TITLE */
+.section-title{
+    text-align:center;
+    margin:50px 0 20px;
+    font-size:28px;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px 50px 60px;
+}
+
+/* CARD */
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.card h3{
+    margin:0;
+    font-size:18px;
+}
+
+.card p{
+    font-size:13px;
+    color:#666;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#111;
+    color:white;
+    margin-top:40px;
+}
+
+/* WHY CHOOSE US */
+
+.features{
+padding:70px 8%;
+background:#fff;
+}
+
+.feature-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.feature-box{
+background:#fafafa;
+padding:35px 25px;
+border-radius:18px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+transition:.35s;
+}
+
+.feature-box:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.icon{
+font-size:45px;
+margin-bottom:15px;
+}
+
+.feature-box h3{
+margin-bottom:10px;
+font-size:22px;
+}
+
+.feature-box p{
+font-size:14px;
+color:#666;
+line-height:1.7;
+}
+
+/* CATEGORY SECTION */
+
+.categories{
+padding:80px 8%;
+background:#f9f9f9;
+}
+
+.category-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.category-card{
+position:relative;
+height:260px;
+border-radius:18px;
+overflow:hidden;
+cursor:pointer;
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+transition:.4s;
+}
+
+.category-card img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:.5s;
+}
+
+.category-card:hover img{
+transform:scale(1.1);
+}
+
+.category-overlay{
+position:absolute;
+bottom:0;
+left:0;
+width:100%;
+padding:20px;
+background:linear-gradient(transparent,rgba(0,0,0,.8));
+color:white;
+}
+
+.category-overlay h3{
+margin:0;
+font-size:22px;
+}
+
+.category-card:hover{
+transform:translateY(-8px);
+}
+
+/* PRODUCTS */
+
+.products{
+
+padding:80px 8%;
+
+background:white;
+
+}
+
+.product-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:30px;
+
+margin-top:40px;
+
+}
+
+.product-card{
+
+background:white;
+
+border-radius:18px;
+
+overflow:hidden;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+transition:.4s;
+
+position:relative;
+
+}
+
+.product-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.product-card img{
+
+width:100%;
+
+height:240px;
+
+object-fit:cover;
+
+transition:.5s;
+
+}
+
+.product-card:hover img{
+
+transform:scale(1.05);
+
+}
+
+.badge{
+
+position:absolute;
+
+top:15px;
+
+left:15px;
+
+background:#E60023;
+
+color:white;
+
+padding:6px 12px;
+
+font-size:12px;
+
+border-radius:20px;
+
+}
+
+.product-info{
+
+padding:20px;
+
+}
+
+.product-info h3{
+
+margin:0;
+
+font-size:22px;
+
+}
+
+.stars{
+
+color:#ffb400;
+
+font-size:18px;
+
+margin:10px 0;
+
+}
+
+.product-info p{
+
+font-size:14px;
+
+color:#666;
+
+line-height:1.6;
+
+}
+
+.buy-btn{
+
+display:inline-block;
+
+margin-top:15px;
+
+padding:12px 24px;
+
+background:#111;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:30px;
+
+transition:.3s;
+
+}
+
+.buy-btn:hover{
+
+background:#E60023;
+
+}
+
+/* TOP PICK */
+
+.top-pick{
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:60px;
+
+padding:100px 8%;
+
+background:#f8f8f8;
+
+flex-wrap:wrap;
+
+}
+
+.top-pick-image{
+
+flex:1;
+
+min-width:300px;
+
+}
+
+.top-pick-image img{
+
+width:100%;
+
+border-radius:20px;
+
+box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.top-pick-content{
+
+flex:1;
+
+min-width:300px;
+
+}
+
+.top-pick-content span{
+
+color:#E60023;
+
+font-weight:600;
+
+}
+
+.top-pick-content h2{
+
+font-size:48px;
+
+margin:15px 0;
+
+}
+
+.top-pick-content p{
+
+color:#666;
+
+line-height:1.8;
+
+margin-bottom:20px;
+
+}
+
+.top-pick-content ul{
+
+list-style:none;
+
+padding:0;
+
+margin-bottom:30px;
+
+}
+
+.top-pick-content li{
+
+margin:12px 0;
+
+font-size:17px;
+
+}
+
+.pick-btn{
+
+display:inline-block;
+
+padding:15px 35px;
+
+background:#111;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:40px;
+
+transition:.3s;
+
+}
+
+.pick-btn:hover{
+
+background:#E60023;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Kitchen Must Haves ⭐</h1>
+        <p>Discover aesthetic & smart kitchen gadgets that make life easier</p>
+        <a class="btn" href="https://www.pinterest.com/" target="_blank">
+            Explore Pinterest
+        </a>
+    </div>
+</div>
+
+<!-- SECTION -->
+<h2 class="section-title"> Trending Kitchen Gadgets</h2>
+
+<div class="grid">
+
+    <div class="card">
+        <img src="./ChatGPT Image Jun 30, 2026, 10_08_47 PM.png">
+        <div class="card-content">
+            <h3>Smart Blender</h3>
+            <p>Make smoothies & shakes in seconds.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="./ChatGPT Image Jun 30, 2026, 09_59_38 PM.png">
+        <div class="card-content">
+            <h3>Knife Set</h3>
+            <p>Professional sharp cutting tools.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="./ChatGPT Image Jun 30, 2026, 10_11_43 PM.png">
+        <div class="card-content">
+            <h3>Kitchen Storage</h3>
+            <p>Minimal & aesthetic organization.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="./ChatGPT Image Jun 30, 2026, 10_07_36 PM.png">
+        <div class="card-content">
+            <h3>Cooking Tools</h3>
+            <p>Modern tools for easy cooking.</p>
+        </div>
+    </div>
+
+</div>
+
+<section class="features">
+
+<h2 class="section-title">Why Choose Us?</h2>
+
+<div class="feature-container">
+
+<div class="feature-box">
+<div class="icon">⭐</div>
+<h3>Premium Quality</h3>
+<p>We feature carefully selected kitchen gadgets that combine quality, style, and durability.</p>
+</div>
+
+<div class="feature-box">
+<div class="icon">🚚</div>
+<h3>Fast & Easy Shopping</h3>
+<p>Find the best kitchen essentials in one place with a smooth shopping experience.</p>
+</div>
+
+<div class="feature-box">
+<div class="icon">💡</div>
+<h3>Smart Kitchen Ideas</h3>
+<p>Discover innovative gadgets and storage solutions that make everyday cooking easier.</p>
+</div>
+
+<div class="feature-box">
+<div class="icon">❤️</div>
+<h3>Trusted Picks</h3>
+<p>Only trending and highly recommended kitchen products are showcased for our visitors.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="categories">
+
+<h2 class="section-title">Shop by Category</h2>
+
+<div class="category-grid">
+
+<div class="category-card">
+<img src="./039b3424-e201-4307-ac99-5ea6c7b06f3a.jpg" alt="Smart Blender">
+<div class="category-overlay">
+<h3>Silicon Spatula</h3>
+</div>
+</div>
+
+<div class="category-card">
+<img src="./1297ac56-f24f-477d-b73d-77a690ada55d.jpg" alt="Knife Set">
+<div class="category-overlay">
+<h3>Vegetable Chopper</h3>
+</div>
+</div>
+
+<div class="category-card">
+<img src="./9b5b8533-d953-4be8-b3c5-08276216c9bf.jpg" alt="Kitchen Storage">
+<div class="category-overlay">
+<h3>Chicken Shredder</h3>
+</div>
+</div>
+
+<div class="category-card">
+<img src="./fc9ea043-bb75-4878-8e74-30cb6426d3f9.jpg" alt="Cooking Tools">
+<div class="category-overlay">
+<h3>Sprayer Bottle</h3>
+</div>
+</div>
+
+<div class="category-card">
+<img src="./61mzbcsd06L._AC_SL1024_.jpg" alt="Coffee">
+<div class="category-overlay">
+<h3>Coffee Essentials</h3>
+</div>
+</div>
+
+<div class="category-card">
+<img src="./be4ab573-b142-41e7-889d-124f2d2c38b6.jpg" alt="Cleaning">
+<div class="category-overlay">
+<h3>Sink Organizer</h3>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="products">
+
+<h2 class="section-title">Featured Products</h2>
+
+<div class="product-grid">
+
+<!-- Product 5 -->
+
+<div class="product-card">
+
+<span class="badge">Editor's Pick</span>
+
+<img src="./61mzbcsd06L._AC_SL1024_.jpg">
+
+<div class="product-info">
+
+<h3>Coffee Essentials</h3>
+
+<div class="stars">★★★★★</div>
+
+<p>Everything you need to brew delicious coffee at home.</p>
+
+<a href="https://www.pinterest.com/kitchenmusthaveshub/" class="buy-btn">View Product</a>
+
+</div>
+
+</div>
+
+
+<!-- Product 6 -->
+
+<div class="product-card">
+
+<span class="badge">Must Have</span>
+
+<img src="./ChatGPT Image Jun 30, 2026, 11_22_02 PM.png">
+
+<div class="product-info">
+
+<h3>Kitchen Accessories</h3>
+
+<div class="stars">★★★★★</div>
+
+<p>Stylish everyday accessories for a modern kitchen.</p>
+
+<a href="https://www.pinterest.com/kitchenmusthaveshub/" class="buy-btn">View Product</a>
+
+</div>
+
+</div>    
+
+<div class="product-card">
+
+<span class="badge">Best Seller</span>
+
+<img src="./ChatGPT Image Jun 30, 2026, 10_08_47 PM.png">
+
+<div class="product-info">
+
+<h3>Smart Blender</h3>
+
+<div class="stars">★★★★★</div>
+
+<p>Perfect smoothies in seconds.</p>
+
+<a href="https://www.pinterest.com/kitchenmusthaveshub/" class="buy-btn">View Product</a>
+
+</div>
+
+</div>
+
+<div class="product-card">
+
+<span class="badge">Popular</span>
+
+<img src="./ChatGPT Image Jun 30, 2026, 09_59_38 PM.png">
+
+<div class="product-info">
+
+<h3>Knife Set</h3>
+
+<div class="stars">★★★★★</div>
+
+<p>Professional stainless steel knives.</p>
+
+<a href="https://www.pinterest.com/kitchenmusthaveshub/" class="buy-btn">View Product</a>
+
+</div>
+
+</div>
+
+<div class="product-card">
+
+<span class="badge">Trending</span>
+
+<img src="./ChatGPT Image Jun 30, 2026, 10_11_43 PM.png">
+
+<div class="product-info">
+
+<h3>Kitchen Storage</h3>
+
+<div class="stars">★★★★★</div>
+
+<p>Keep your kitchen neat & organized.</p>
+
+<a href="https://www.pinterest.com/kitchenmusthaveshub/" class="buy-btn">View Product</a>
+
+</div>
+
+</div>
+
+<div class="product-card">
+
+<span class="badge">New</span>
+
+<img src="./ChatGPT Image Jun 30, 2026, 10_07_36 PM.png">
+
+<div class="product-info">
+
+<h3>Cooking Tools</h3>
+
+<div class="stars">★★★★★</div>
+
+<p>Essential tools for every kitchen.</p>
+
+<a href="https://www.pinterest.com/kitchenmusthaveshub/" class="buy-btn">View Product</a>
+
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+<section class="top-pick">
+
+<div class="top-pick-image">
+
+<img src="./ChatGPT Image Jun 30, 2026, 10_08_47 PM.png">
+
+</div>
+
+<div class="top-pick-content">
+
+<span>🔥 Editor's Choice</span>
+
+<h2>Smart Blender Pro</h2>
+
+<p>
+Make smoothies, juices and protein shakes effortlessly with this powerful smart blender. Designed for modern kitchens with style and performance in mind.
+</p>
+
+<ul>
+
+<li>✔ Premium Quality</li>
+
+<li>✔ Powerful Motor</li>
+
+<li>✔ Easy To Clean</li>
+
+<li>✔ Best Seller</li>
+
+</ul>
+
+<a href="https://www.pinterest.com/kitchenmusthaveshub/" class="pick-btn">View Product →</a>
+
+</div>
+
+</section>
+
+<footer>
+    © 2026 Kitchen Must Haves ⭐ | Pinterest Inspired Design
+</footer>
+
+</body>
+</html>
